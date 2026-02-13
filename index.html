@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Mood Booster 🌸</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/favicon.png">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="./assets/soft-bg-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="music-btn" title="Toggle Music">🎵</button>
+
+    <div class="container">
+
+        <div class="sparkle-inner"></div>
+        <div class="sparkle-inner"></div>
+        <div class="sparkle-inner"></div>
+        <div class="sparkle-inner"></div>
+        <div class="sparkle-inner"></div>
+        <h1>Personalized Mood Booster Experience 🌸</h1>
+
+        <p id="message">
+            A small interactive web experience designed to spread positivity,
+            appreciation, and good vibes through thoughtful UI elements.
+        </p>
+
+        <div class="button-group">
+            <button id="surprise-btn">Surprise Me! 🎉</button>
+            <button id="wishes-btn">Positive Wishes 💫</button>
+            <button id="letter-btn">Read Appreciation Note 💌</button>
+            <button id="countdown-btn">Friendship Timeline ⏰</button>
+            <button id="facts-btn">Feel-Good Facts 🌟</button>
+            <button id="quote-btn">Quote of the Day 📜</button>
+        </div>
+
+        <!-- Wishes Section -->
+        <div class="wishes" id="wishes">
+            <h3>Positive Wishes 💫</h3>
+
+            <div class="wish-item">
+                <span class="wish-icon">🌟</span>
+                <span class="wish-text">
+                    May you always chase your goals fearlessly and believe in your potential.
+                </span>
+            </div>
+
+            <div class="wish-item">
+                <span class="wish-icon">💖</span>
+                <span class="wish-text">
+                    Surround yourself with people who uplift and inspire you every day.
+                </span>
+            </div>
+
+            <div class="wish-item">
+                <span class="wish-icon">☀️</span>
+                <span class="wish-text">
+                    May each morning bring clarity and each night bring gratitude.
+                </span>
+            </div>
+
+            <div class="wish-item">
+                <span class="wish-icon">🌈</span>
+                <span class="wish-text">
+                    Embrace challenges as opportunities for growth and transformation.
+                </span>
+            </div>
+
+            <div class="wish-item">
+                <span class="wish-icon">✨</span>
+                <span class="wish-text">
+                    Never underestimate the impact of your kindness and positivity.
+                </span>
+            </div>
+
+            <div class="wish-item">
+                <span class="wish-icon">🦋</span>
+                <span class="wish-text">
+                    Stay authentic, confident, and proud of who you are.
+                </span>
+            </div>
+        </div>
+
+        <!-- Appreciation Note -->
+        <div class="love-letter" id="letter">
+            <p>Dear Friend,</p>
+
+            <p>
+                This interactive page was created as a small digital experience
+                to celebrate positivity, gratitude, and meaningful connections.
+            </p>
+
+            <p>
+                Thoughtful design, soft animations, and uplifting words can
+                transform a simple webpage into something emotionally engaging.
+            </p>
+
+            <p>
+                Thank you for being part of the journey of growth, learning,
+                and creativity.
+            </p>
+
+            <p>With appreciation,</p>
+            <p><strong>Hassan Javed</strong></p>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown" id="countdown">
+            <h3>Friendship Timeline Tracker 🎊</h3>
+
+            <div class="countdown-timer">
+                <div class="time-unit">
+                    <span class="time-value" id="days">0</span>
+                    <span class="time-label">Days</span>
+                </div>
+
+                <div class="time-unit">
+                    <span class="time-value" id="hours">0</span>
+                    <span class="time-label">Hours</span>
+                </div>
+
+                <div class="time-unit">
+                    <span class="time-value" id="minutes">0</span>
+                    <span class="time-label">Minutes</span>
+                </div>
+
+                <div class="time-unit">
+                    <span class="time-value" id="seconds">0</span>
+                    <span class="time-label">Seconds</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feel-Good Facts -->
+        <div class="fun-facts" id="facts">
+            <h3>Feel-Good Facts 🌈</h3>
+
+            <div class="fact-item">
+                💗 Smiling can naturally boost mood and reduce stress.
+            </div>
+
+            <div class="fact-item">
+                🌸 Soft pastel colors are known to create a calming effect.
+            </div>
+
+            <div class="fact-item">
+                🎧 Music has the power to improve emotional well-being.
+            </div>
+
+            <div class="fact-item">
+                ✨ Small positive messages can brighten someone's entire day.
+            </div>
+
+            <div class="fact-item">
+                🌙 Even difficult phases eventually pass — growth always follows.
+            </div>
+        </div>
+
+        <!-- Quote Section -->
+        <div class="quote-box" id="quote">
+            <p id="quote-text">
+                "Positivity is not about ignoring challenges — it's about choosing hope in the middle of them."
+            </p>
+            <button onclick="changeQuote()" style="margin-top: 15px; background: rgba(255,255,255,0.3);">
+                New Quote ✨
+            </button>
+        </div>
+
+        <div class="animation-area"></div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <span class="footer-text">
+                Crafted with <span class="heart">❤️</span> and creative passion by
+                <a href="https://hassanjaveds.netlify.app/" target="_blank" class="footer-link">
+                    Hassan Javed
+                </a>
+            </span>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
